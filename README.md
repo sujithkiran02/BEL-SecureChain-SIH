@@ -1,4 +1,4 @@
-# BEL SecureChain — Defense-Grade SSI, Post-Quantum Verifiable Credentials & Zero-Trust Architecture
+# BEL SecureChain — Defense-Grade SSI,Post-Quantum Verifiable Credentials & Zero-Trust Architecture
 
 **Smart India Hackathon Problem 2026SIH ** 
 
