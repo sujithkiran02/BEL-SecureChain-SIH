@@ -97,7 +97,7 @@
 - Dual-Proof Hybrid Architecture: Credentials contain both Classical ECDSA Secp256k1 and Post-Quantum ML-DSA-65 signatures.
 - Full cryptographic verification with tamper rejection.
 
-### 3. W3C Verifiable Credentials (VC) System
+### 3. W3C-w3c Verifiable Credentials (VC) System
 - Standards-compliant JSON-LD credentials (`SecurityClearanceCredential`, `EmployeeCredential`, `FacilityAccessCredential`).
 - Complete issuance, holder presentation, cryptographic verification, and revocation cascade.
 
